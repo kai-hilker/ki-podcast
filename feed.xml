@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sat, 14 Nov 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>KI-Wochenpodcast – 15. November 2026</title>
+      <description>Die KI-Woche vom 8. bis 14. November: Jensen Huang verlässt Nvidia, Anthropic mit neuem Spitzenmodell vor dem Börsengang, Google öffnet zwei Gemini-Modelle und OpenAI will Einkäufe direkt in ChatGPT.</description>
+      <content:encoded><![CDATA[<p>Die KI-Woche vom 8. bis 14. November: Jensen Huang verlässt Nvidia, Anthropic mit neuem Spitzenmodell vor dem Börsengang, Google öffnet zwei Gemini-Modelle und OpenAI will Einkäufe direkt in ChatGPT.</p>]]></content:encoded>
+      <pubDate>Sun, 15 Nov 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">ki-wochenpodcast-2026-11-15</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Wochenpodcast_2026-11-15.mp3" length="12606064" type="audio/mpeg"/>
+      <itunes:title>KI-Wochenpodcast – 15. November 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>26:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Die KI-Woche vom 8. bis 14. November: Jensen Huang verlässt Nvidia, Anthropic mit neuem Spitzenmodell vor dem Börsengang, Google öffnet zwei Gemini-Modelle und OpenAI will Einkäufe direkt in ChatGPT.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Europa-Wochenpodcast – 14. November 2026</title>
