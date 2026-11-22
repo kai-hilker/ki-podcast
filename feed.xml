@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sat, 21 Nov 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>KI-Wochenpodcast – 22. November 2026</title>
+      <description>Die KI-Woche vom 15. bis 21. November: Anthropics Rekord-Börsengang, glänzende Nvidia-Zahlen trotz Börsenschwäche und neue Modelle von OpenAI, Google, Microsoft und Alibaba.</description>
+      <content:encoded><![CDATA[<p>Die KI-Woche vom 15. bis 21. November: Anthropics Rekord-Börsengang, glänzende Nvidia-Zahlen trotz Börsenschwäche und neue Modelle von OpenAI, Google, Microsoft und Alibaba.</p>]]></content:encoded>
+      <pubDate>Sun, 22 Nov 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">ki-wochenpodcast-2026-11-22</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Wochenpodcast_2026-11-22.mp3" length="12929392" type="audio/mpeg"/>
+      <itunes:title>KI-Wochenpodcast – 22. November 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>26:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Die KI-Woche vom 15. bis 21. November: Anthropics Rekord-Börsengang, glänzende Nvidia-Zahlen trotz Börsenschwäche und neue Modelle von OpenAI, Google, Microsoft und Alibaba.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Europa-Wochenpodcast – 21. November 2026</title>
