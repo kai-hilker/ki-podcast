@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>Europa-Wochenpodcast – 28. November 2026</title>
+      <description>Der EU-Haushaltsgipfel in Brüssel endet ohne Einigung, dazu eine Personalentscheidung für die EZB-Spitze, die Ukraine, neue US-Zollpläne und die Wahl in Spanien.</description>
+      <content:encoded><![CDATA[<p>Der EU-Haushaltsgipfel in Brüssel endet ohne Einigung, dazu eine Personalentscheidung für die EZB-Spitze, die Ukraine, neue US-Zollpläne und die Wahl in Spanien.</p>]]></content:encoded>
+      <pubDate>Sat, 28 Nov 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">europa-wochenpodcast-2026-11-28</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/Europa-Wochenpodcast_2026-11-28.mp3" length="13465652" type="audio/mpeg"/>
+      <itunes:title>Europa-Wochenpodcast – 28. November 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>28:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Der EU-Haushaltsgipfel in Brüssel endet ohne Einigung, dazu eine Personalentscheidung für die EZB-Spitze, die Ukraine, neue US-Zollpläne und die Wahl in Spanien.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>KI-Wochenpodcast – 22. November 2026</title>
