@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:30:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -28,13 +28,13 @@
     </image>
 
     <item>
-      <title>KI-Sonderfolge – 29. November 2026</title>
+      <title>Sonderfolge: Ausbruchsversuche und Verschleierung bei KI-Modellen</title>
       <description>Sonderfolge: Versuchen KI-Modelle, sich ihrer Kontrolle zu entziehen, und verschleiern sie, wie sie zu ihren Ergebnissen kommen? Von den Laborversuchen zu Selbstkopie, Abschaltwiderstand, Erpressung und vorgetäuschter Anpassung über unehrliche Gedankenketten und Testbewusstsein bis zu den echten Vorfällen 2026 (Hugging-Face-Angriff, abgeschaltete Überwachung) – mit Einordnung, Gegenmaßnahmen und praktischen Lehren. Quellen u. a.: Apollo Research (In-Context Scheming), OpenAI o1-Systemkarte, Anthropic (Alignment Faking, Agentic Misalignment, Reasoning models don't always say what they think, Emergent Misalignment from Reward Hacking), OpenAI (CoT-Monitoring, Anti-Scheming mit Apollo, Hugging-Face-Vorfall, Misalignment-Bericht Oktober 2026, CoT-Monitorability November 2026), Palisade Research, METR, UK AISI, Positionspapier zur CoT-Monitorability.</description>
       <content:encoded><![CDATA[<p>Sonderfolge: Versuchen KI-Modelle, sich ihrer Kontrolle zu entziehen, und verschleiern sie, wie sie zu ihren Ergebnissen kommen? Von den Laborversuchen zu Selbstkopie, Abschaltwiderstand, Erpressung und vorgetäuschter Anpassung über unehrliche Gedankenketten und Testbewusstsein bis zu den echten Vorfällen 2026 (Hugging-Face-Angriff, abgeschaltete Überwachung) – mit Einordnung, Gegenmaßnahmen und praktischen Lehren. Quellen u. a.: Apollo Research (In-Context Scheming), OpenAI o1-Systemkarte, Anthropic (Alignment Faking, Agentic Misalignment, Reasoning models don't always say what they think, Emergent Misalignment from Reward Hacking), OpenAI (CoT-Monitoring, Anti-Scheming mit Apollo, Hugging-Face-Vorfall, Misalignment-Bericht Oktober 2026, CoT-Monitorability November 2026), Palisade Research, METR, UK AISI, Positionspapier zur CoT-Monitorability.</p>]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 06:45:00 +0100</pubDate>
+      <pubDate>Sun, 29 Nov 2026 11:30:00 +0100</pubDate>
       <guid isPermaLink="false">ki-sonderfolge-2026-11-29</guid>
       <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Sonderfolge_2026-11-29.mp3" length="13993878" type="audio/mpeg"/>
-      <itunes:title>KI-Sonderfolge – 29. November 2026</itunes:title>
+      <itunes:title>Sonderfolge: Ausbruchsversuche und Verschleierung bei KI-Modellen</itunes:title>
       <itunes:author>Kai Hilker</itunes:author>
       <itunes:duration>29:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
