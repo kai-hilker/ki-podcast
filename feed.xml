@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>KI-Wochenpodcast – 29. November 2026</title>
+      <description>Die Woche vom 22. bis 28. November: Jensen Huang ist zurück an der Nvidia-Spitze, die Börse erlebt ihre beste Woche seit über einem Jahr, Exportregeln bremsen Chinas KI-Labore, und ein Bericht zeigt die Sorgen in den Laboren.</description>
+      <content:encoded><![CDATA[<p>Die Woche vom 22. bis 28. November: Jensen Huang ist zurück an der Nvidia-Spitze, die Börse erlebt ihre beste Woche seit über einem Jahr, Exportregeln bremsen Chinas KI-Labore, und ein Bericht zeigt die Sorgen in den Laboren.</p>]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">ki-wochenpodcast-2026-11-29</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Wochenpodcast_2026-11-29.mp3" length="13159408" type="audio/mpeg"/>
+      <itunes:title>KI-Wochenpodcast – 29. November 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>27:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Die Woche vom 22. bis 28. November: Jensen Huang ist zurück an der Nvidia-Spitze, die Börse erlebt ihre beste Woche seit über einem Jahr, Exportregeln bremsen Chinas KI-Labore, und ein Bericht zeigt die Sorgen in den Laboren.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Europa-Wochenpodcast – 28. November 2026</title>
