@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 11:30:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>Europa-Wochenpodcast – 5. Dezember 2026</title>
+      <description>Ruhe vor dem Sturm: Vor dem EU-Dezembergipfel gehen Haushalt, Ukraine-Gelder und Zolldrohungen aus Washington in die entscheidende Runde. Außerdem Inflation und EZB, Gas im Winter sowie Paris, London, Warschau und die Wahl in Spanien.</description>
+      <content:encoded><![CDATA[<p>Ruhe vor dem Sturm: Vor dem EU-Dezembergipfel gehen Haushalt, Ukraine-Gelder und Zolldrohungen aus Washington in die entscheidende Runde. Außerdem Inflation und EZB, Gas im Winter sowie Paris, London, Warschau und die Wahl in Spanien.</p>]]></content:encoded>
+      <pubDate>Sat, 05 Dec 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">europa-wochenpodcast-2026-12-05</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/Europa-Wochenpodcast_2026-12-05.mp3" length="13555123" type="audio/mpeg"/>
+      <itunes:title>Europa-Wochenpodcast – 5. Dezember 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>28:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Ruhe vor dem Sturm: Vor dem EU-Dezembergipfel gehen Haushalt, Ukraine-Gelder und Zolldrohungen aus Washington in die entscheidende Runde. Außerdem Inflation und EZB, Gas im Winter sowie Paris, London, Warschau und die Wahl in Spanien.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Sonderfolge: Ausbruchsversuche und Verschleierung bei KI-Modellen</title>
