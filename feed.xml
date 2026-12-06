@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>KI-Wochenpodcast – 6. Dezember 2026</title>
+      <description>Die Woche vom 29. November bis 5. Dezember: Anthropics Ergebnisse zur Gitter-Kryptografie und was sie für Verschlüsselung bedeuten, Hackerangriffe, ein König und ein Premierminister, ein Chipkonzern, der seine Führung rügt, und der steile Kursrutsch bei KI-Aktien am Freitag.</description>
+      <content:encoded><![CDATA[<p>Die Woche vom 29. November bis 5. Dezember: Anthropics Ergebnisse zur Gitter-Kryptografie und was sie für Verschlüsselung bedeuten, Hackerangriffe, ein König und ein Premierminister, ein Chipkonzern, der seine Führung rügt, und der steile Kursrutsch bei KI-Aktien am Freitag.</p>]]></content:encoded>
+      <pubDate>Sun, 06 Dec 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">ki-wochenpodcast-2026-12-06</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Wochenpodcast_2026-12-06.mp3" length="13005423" type="audio/mpeg"/>
+      <itunes:title>KI-Wochenpodcast – 6. Dezember 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>27:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Die Woche vom 29. November bis 5. Dezember: Anthropics Ergebnisse zur Gitter-Kryptografie und was sie für Verschlüsselung bedeuten, Hackerangriffe, ein König und ein Premierminister, ein Chipkonzern, der seine Führung rügt, und der steile Kursrutsch bei KI-Aktien am Freitag.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Europa-Wochenpodcast – 5. Dezember 2026</title>
