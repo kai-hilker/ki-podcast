@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>Europa-Wochenpodcast – 12. Dezember 2026</title>
+      <description>Der Dezembergipfel ist nach einem Brief von Pedro Sánchez auf Januar verschoben, die Ukraine-Finanzierung hängt in der Warteschleife. Dazu: neues Russland-Sanktionspaket, Einigung zum digitalen Euro, EZB-Zinsentscheid und der Blick nach Paris, London und Warschau.</description>
+      <content:encoded><![CDATA[<p>Der Dezembergipfel ist nach einem Brief von Pedro Sánchez auf Januar verschoben, die Ukraine-Finanzierung hängt in der Warteschleife. Dazu: neues Russland-Sanktionspaket, Einigung zum digitalen Euro, EZB-Zinsentscheid und der Blick nach Paris, London und Warschau.</p>]]></content:encoded>
+      <pubDate>Sat, 12 Dec 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">europa-wochenpodcast-2026-12-12</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/Europa-Wochenpodcast_2026-12-12.mp3" length="12939380" type="audio/mpeg"/>
+      <itunes:title>Europa-Wochenpodcast – 12. Dezember 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>26:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Der Dezembergipfel ist nach einem Brief von Pedro Sánchez auf Januar verschoben, die Ukraine-Finanzierung hängt in der Warteschleife. Dazu: neues Russland-Sanktionspaket, Einigung zum digitalen Euro, EZB-Zinsentscheid und der Blick nach Paris, London und Warschau.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>KI-Wochenpodcast – 6. Dezember 2026</title>
