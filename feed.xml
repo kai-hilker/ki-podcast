@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>KI-Wochenpodcast – 13. Dezember 2026</title>
+      <description>Die KI-Woche vom 6. bis 12. Dezember: OpenAIs neues Spitzenmodell GPT-6.3 Astra, das Wettrennen um persönliche KI-Agenten auch in der EU, Anthropics neue Risikoeinschätzung sowie Nvidia und Musks Rechenzentrumspläne.</description>
+      <content:encoded><![CDATA[<p>Die KI-Woche vom 6. bis 12. Dezember: OpenAIs neues Spitzenmodell GPT-6.3 Astra, das Wettrennen um persönliche KI-Agenten auch in der EU, Anthropics neue Risikoeinschätzung sowie Nvidia und Musks Rechenzentrumspläne.</p>]]></content:encoded>
+      <pubDate>Sun, 13 Dec 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">ki-wochenpodcast-2026-12-13</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Wochenpodcast_2026-12-13.mp3" length="12704944" type="audio/mpeg"/>
+      <itunes:title>KI-Wochenpodcast – 13. Dezember 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>26:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Die KI-Woche vom 6. bis 12. Dezember: OpenAIs neues Spitzenmodell GPT-6.3 Astra, das Wettrennen um persönliche KI-Agenten auch in der EU, Anthropics neue Risikoeinschätzung sowie Nvidia und Musks Rechenzentrumspläne.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Europa-Wochenpodcast – 12. Dezember 2026</title>
