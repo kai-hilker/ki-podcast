@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>Europa-Wochenpodcast – 19. Dezember 2026</title>
+      <description>Die Woche in Europa: EU-Indien-Handelsabkommen, neue Zinserhöhung der EZB, Abkehr vom Verbrenner-Aus und Deutschlands Einstieg bei KNDS. Dazu der Blick nach Paris, London und Polen.</description>
+      <content:encoded><![CDATA[<p>Die Woche in Europa: EU-Indien-Handelsabkommen, neue Zinserhöhung der EZB, Abkehr vom Verbrenner-Aus und Deutschlands Einstieg bei KNDS. Dazu der Blick nach Paris, London und Polen.</p>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">europa-wochenpodcast-2026-12-19</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/Europa-Wochenpodcast_2026-12-19.mp3" length="13491956" type="audio/mpeg"/>
+      <itunes:title>Europa-Wochenpodcast – 19. Dezember 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>28:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Die Woche in Europa: EU-Indien-Handelsabkommen, neue Zinserhöhung der EZB, Abkehr vom Verbrenner-Aus und Deutschlands Einstieg bei KNDS. Dazu der Blick nach Paris, London und Polen.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>KI-Wochenpodcast – 13. Dezember 2026</title>
