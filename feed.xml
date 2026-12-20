@@ -9,7 +9,7 @@
     <description>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</description>
     <language>de</language>
     <copyright>© Kai Hilker</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 06:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:45:00 +0100</lastBuildDate>
     <atom:link href="https://kai-hilker.github.io/ki-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Kai Hilker</itunes:author>
     <itunes:summary>Kais wöchentliche Podcasts: KI-News (sonntags) und Europa – Verteidigung, Wirtschaft, Politik (samstags). Privat für Kai Hilker.</itunes:summary>
@@ -26,6 +26,21 @@
       <title>Kai Podcast Serie</title>
       <link>https://kai-hilker.github.io/ki-podcast/</link>
     </image>
+
+    <item>
+      <title>KI-Wochenpodcast – 20. Dezember 2026</title>
+      <description>Googles Vorweihnachtssprint mit Gemini Helium und der Milliardenstrafe, OpenAIs Sprachsteuerung für den Computer und Mistrals Antwort auf DeepSeek. Außerdem: Anthropics Sicherheitsgrenze, Metas Allianz mit Microsoft und Spannungen bei Nvidia und Oracle.</description>
+      <content:encoded><![CDATA[<p>Googles Vorweihnachtssprint mit Gemini Helium und der Milliardenstrafe, OpenAIs Sprachsteuerung für den Computer und Mistrals Antwort auf DeepSeek. Außerdem: Anthropics Sicherheitsgrenze, Metas Allianz mit Microsoft und Spannungen bei Nvidia und Oracle.</p>]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0100</pubDate>
+      <guid isPermaLink="false">ki-wochenpodcast-2026-12-20</guid>
+      <enclosure url="https://kai-hilker.github.io/ki-podcast/episodes/KI-Wochenpodcast_2026-12-20.mp3" length="12033136" type="audio/mpeg"/>
+      <itunes:title>KI-Wochenpodcast – 20. Dezember 2026</itunes:title>
+      <itunes:author>Kai Hilker</itunes:author>
+      <itunes:duration>25:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Googles Vorweihnachtssprint mit Gemini Helium und der Milliardenstrafe, OpenAIs Sprachsteuerung für den Computer und Mistrals Antwort auf DeepSeek. Außerdem: Anthropics Sicherheitsgrenze, Metas Allianz mit Microsoft und Spannungen bei Nvidia und Oracle.</itunes:summary>
+      <itunes:image href="https://kai-hilker.github.io/ki-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>Europa-Wochenpodcast – 19. Dezember 2026</title>
